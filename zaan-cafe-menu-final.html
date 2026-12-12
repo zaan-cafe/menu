@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZAAN BAKERY &amp; CAFE | زان بيكري آند كافيه</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --zaan-green: #14492C;
+      --zaan-green-dark: #0D321E;
+      --zaan-green-light: #1F633E;
+      --zaan-gold: #D3B46C;
+      --zaan-gold-soft: #E5CD93;
+      --zaan-cream: #F9F7F2;
+      --zaan-sand: #EFECE4;
+      --zaan-ink: #17231C;
+      --zaan-muted: #5A6B60;
+      --zaan-white: #FFFFFF;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --shadow-luxury: 0 20px 50px rgba(13, 50, 30, 0.08);
+      --shadow-card: 0 12px 30px rgba(13, 50, 30, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--zaan-cream);
+      color: var(--zaan-ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    body[dir="ltr"] {
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+    }
+
+    .serif-en {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    /* Header & Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(13, 50, 30, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(211, 180, 108, 0.25);
+      padding: 0.75rem 5%;
+    }
+
+    .nav-container {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none;
+      color: var(--zaan-white);
+    }
+
+    .zaan-logo-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--zaan-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.22);
+      flex-shrink: 0;
+      padding: 4px;
+    }
+
+    .zaan-logo-circle svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .brand-text h1 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--zaan-white);
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      font-size: 0.75rem;
+      color: var(--zaan-gold);
+      display: block;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 1.8rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: rgba(255, 255, 255, 0.88);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.25s;
+    }
+
+    nav a:hover {
+      color: var(--zaan-gold);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn-outline-gold {
+      background: transparent;
+      border: 1px solid var(--zaan-gold);
+      color: var(--zaan-gold);
+      padding: 0.45rem 1rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+
+    .btn-outline-gold:hover {
+      background: var(--zaan-gold);
+      color: var(--zaan-green-dark);
+    }
+
+    .btn-cart {
+      background: var(--zaan-gold);
+      color: var(--zaan-green-dark);
+      border: none;
+      padding: 0.5rem 1.15rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.88rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 6px 18px rgba(211, 180, 108, 0.35);
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .btn-cart:hover {
+      background: var(--zaan-gold-soft);
+      transform: translateY(-1px);
+    }
+
+    .cart-badge {
+      background: var(--zaan-green-dark);
+      color: var(--zaan-white);
+      border-radius: 50%;
+      width: 22px;
+      height: 22px;
+      font-size: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: radial-gradient(circle at top right, #1D5E3A 0%, var(--zaan-green-dark) 75%);
+      color: var(--zaan-white);
+      padding: 4.5rem 5% 5.5rem;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 3px solid var(--zaan-gold);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(211, 180, 108, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      align-items: center;
+      gap: 3rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(211, 180, 108, 0.15);
+      border: 1px solid rgba(211, 180, 108, 0.45);
+      color: var(--zaan-gold-soft);
+      padding: 0.4rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h2 {
+      font-size: clamp(2rem, 4vw, 3.35rem);
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero h2 span {
+      color: var(--zaan-gold);
+    }
+
+    .hero p {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 1.08rem;
+      max-width: 580px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .btn-primary-gold {
+      background: var(--zaan-gold);
+      color: var(--zaan-green-dark);
+      padding: 0.85rem 2rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1rem;
+      transition: all 0.25s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary-gold:hover {
+      background: var(--zaan-gold-soft);
+      transform: translateY(-2px);
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--zaan-white);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 0.85rem 1.8rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: all 0.25s;
+    }
+
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .hero-info-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .hero-info-item strong {
+      color: var(--zaan-gold);
+      display: block;
+      font-size: 0.8rem;
+    }
+
+    .hero-emblem-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(211, 180, 108, 0.3);
+      border-radius: 32px;
+      padding: 2.8rem 2rem;
+      text-align: center;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero-logo-large {
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      background: var(--zaan-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.3);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-logo-large svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-emblem-caption {
+      font-size: 0.82rem;
+      letter-spacing: 2px;
+      color: var(--zaan-gold);
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    /* Section Base */
+    section {
+      padding: 4.5rem 5%;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 3rem;
+    }
+
+    .section-subtitle {
+      color: var(--zaan-green-light);
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      font-weight: 800;
+      color: var(--zaan-green-dark);
+      margin-bottom: 0.7rem;
+    }
+
+    .section-desc {
+      color: var(--zaan-muted);
+      font-size: 1rem;
+    }
+
+    /* Luxury Category Cards Grid */
+    .menu-search-bar {
+      max-width: 520px;
+      margin: 0 auto 2.5rem;
+      position: relative;
+    }
+
+    .menu-search-bar input {
+      width: 100%;
+      padding: 0.9rem 1.4rem;
+      border-radius: 999px;
+      border: 1.5px solid rgba(20, 73, 44, 0.2);
+      background: var(--zaan-white);
+      font-family: inherit;
+      font-size: 0.98rem;
+      color: var(--zaan-ink);
+      box-shadow: 0 8px 24px rgba(13, 50, 30, 0.05);
+      outline: none;
+      transition: border-color 0.25s;
+    }
+
+    .menu-search-bar input:focus {
+      border-color: var(--zaan-green);
+    }
+
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 2.2rem 1.4rem;
+      padding-top: 1.5rem;
+    }
+
+    .category-tile {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      user-select: none;
+    }
+
+    .category-tile:hover {
+      transform: translateY(-7px);
+    }
+
+    .category-circle-badge {
+      width: 132px;
+      height: 132px;
+      border-radius: 50%;
+      background: var(--zaan-green-dark);
+      border: 4px solid var(--zaan-white);
+      box-shadow: 0 10px 25px rgba(13, 50, 30, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      transition: background 0.3s, box-shadow 0.3s;
+    }
+
+    .category-tile:hover .category-circle-badge {
+      background: var(--zaan-green);
+      box-shadow: 0 14px 32px rgba(20, 73, 44, 0.32);
+    }
+
+    .category-circle-badge svg {
+      width: 64px;
+      height: 64px;
+      stroke: var(--zaan-gold);
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .category-gold-plate {
+      width: 100%;
+      max-width: 165px;
+      background: linear-gradient(180deg, #DFC27D 0%, #CFAF63 100%);
+      border-radius: 0 0 22px 22px;
+      margin-top: -42px;
+      padding: 54px 12px 18px;
+      text-align: center;
+      box-shadow: 0 10px 24px rgba(207, 175, 99, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      transition: background 0.3s;
+    }
+
+    .category-tile:hover .category-gold-plate {
+      background: linear-gradient(180deg, #E8CD8C 0%, #D6B76E 100%);
+    }
+
+    .category-gold-plate h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--zaan-green-dark);
+      line-height: 1.3;
+      margin-bottom: 0.2rem;
+    }
+
+    .category-gold-plate span {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: rgba(13, 50, 30, 0.75);
+      display: block;
+    }
+
+    /* Active Category Items Panel */
+    .category-items-view {
+      display: none;
+      animation: fadeSlideUp 0.35s ease;
+    }
+
+    .category-items-view.active {
+      display: block;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .category-topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background: var(--zaan-white);
+      padding: 1.1rem 1.6rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      margin-bottom: 2rem;
+      border-right: 5px solid var(--zaan-gold);
+    }
+
+    body[dir="ltr"] .category-topbar {
+      border-right: none;
+      border-left: 5px solid var(--zaan-gold);
+    }
+
+    .btn-back-categories {
+      background: var(--zaan-green-dark);
+      color: var(--zaan-white);
+      border: none;
+      padding: 0.65rem 1.35rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: background 0.25s;
+    }
+
+    .btn-back-categories:hover {
+      background: var(--zaan-green-light);
+    }
+
+    .active-cat-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--zaan-green-dark);
+    }
+
+    .items-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .menu-item-card {
+      background: var(--zaan-white);
+      border-radius: var(--radius-md);
+      padding: 1.35rem 1.4rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(20, 73, 44, 0.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .menu-item-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--zaan-gold);
+    }
+
+    .item-names h4 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--zaan-green-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .item-names p {
+      font-size: 0.85rem;
+      color: var(--zaan-muted);
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+
+    .item-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 0.85rem;
+      border-top: 1px dashed rgba(20, 73, 44, 0.14);
+    }
+
+    .item-price {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--zaan-green);
+    }
+
+    .item-price small {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--zaan-muted);
+    }
+
+    .btn-add-item {
+      background: var(--zaan-green-dark);
+      color: var(--zaan-gold);
+      border: 1px solid var(--zaan-green-dark);
+      padding: 0.48rem 1.1rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-add-item:hover {
+      background: var(--zaan-gold);
+      color: var(--zaan-green-dark);
+      border-color: var(--zaan-gold);
+    }
+
+    /* Story & Reservation Section */
+    .story-section {
+      background: var(--zaan-sand);
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .luxury-card {
+      background: var(--zaan-white);
+      border-radius: var(--radius-lg);
+      padding: 2.2rem;
+      box-shadow: var(--shadow-luxury);
+      border-top: 4px solid var(--zaan-green);
+    }
+
+    .luxury-card h3 {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--zaan-green-dark);
+      margin-bottom: 0.8rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-bottom: 0.35rem;
+      color: var(--zaan-green-dark);
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border-radius: 12px;
+      border: 1.5px solid rgba(20, 73, 44, 0.18);
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: var(--zaan-cream);
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      border-color: var(--zaan-green);
+      background: var(--zaan-white);
+    }
+
+    /* Cart Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(13, 50, 30, 0.55);
+      backdrop-filter: blur(4px);
+      z-index: 200;
+      display: none;
+    }
+
+    .drawer-backdrop.open {
+      display: block;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      max-width: 420px;
+      background: var(--zaan-white);
+      z-index: 210;
+      transform: translateX(-105%);
+      transition: transform 0.32s ease;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 10px 0 40px rgba(0, 0, 0, 0.2);
+    }
+
+    body[dir="ltr"] .cart-drawer {
+      left: auto;
+      right: 0;
+      transform: translateX(105%);
+    }
+
+    .cart-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      background: var(--zaan-green-dark);
+      color: var(--zaan-white);
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--zaan-gold);
+    }
+
+    .drawer-header h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+    }
+
+    .btn-close-drawer {
+      background: transparent;
+      border: none;
+      color: var(--zaan-gold);
+      font-size: 1.6rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1.3rem 1.5rem;
+    }
+
+    .cart-item-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid rgba(20, 73, 44, 0.1);
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .qty-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1px solid var(--zaan-green);
+      background: var(--zaan-cream);
+      color: var(--zaan-green-dark);
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .drawer-footer {
+      padding: 1.25rem 1.5rem;
+      background: var(--zaan-cream);
+      border-top: 1px solid rgba(20, 73, 44, 0.12);
+    }
+
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--zaan-green-dark);
+      margin-bottom: 1rem;
+    }
+
+    .btn-whatsapp-send {
+      width: 100%;
+      background: #1E8E4E;
+      color: var(--zaan-white);
+      border: none;
+      padding: 0.9rem;
+      border-radius: 14px;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 1rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      box-shadow: 0 8px 20px rgba(30, 142, 78, 0.28);
+      transition: background 0.2s;
+    }
+
+    .btn-whatsapp-send:hover {
+      background: #17733E;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--zaan-green-dark);
+      color: rgba(255, 255, 255, 0.85);
+      padding: 3.5rem 5% 2rem;
+      border-top: 3px solid var(--zaan-gold);
+    }
+
+    .footer-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+      padding-bottom: 2.2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-bottom {
+      max-width: 1240px;
+      margin: 1.5rem auto 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--zaan-green-dark);
+      color: var(--zaan-gold);
+      border: 1px solid var(--zaan-gold);
+      padding: 0.8rem 1.4rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      z-index: 300;
+      opacity: 0;
+      transform: translateY(15px);
+      pointer-events: none;
+      transition: all 0.3s;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero p {
+        margin-inline: auto;
+      }
+      .hero-cta-group,
+      .hero-info-strip {
+        justify-content: center;
+      }
+      nav ul {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.8rem 0.9rem;
+      }
+      .category-circle-badge {
+        width: 112px;
+        height: 112px;
+      }
+      .category-circle-badge svg {
+        width: 54px;
+        height: 54px;
+      }
+    }
+  </style>
+</head>
+<body dir="rtl">
+
+  <!-- Reusable SVG Logo Definition -->
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <g id="zaan-script-mark">
+        <path d="M22,52 C35,48 54,48 64,51 C50,63 32,78 22,92 C35,96 52,95 66,88 C72,85 75,78 82,76 C88,74 94,77 95,84 C96,91 88,96 81,95 C75,94 73,88 76,82 C81,74 92,74 96,83 C99,90 103,95 110,94 C116,93 119,86 123,80 C128,74 137,74 140,82 C142,88 136,95 129,94 C123,93 121,87 124,81 C129,74 139,75 142,84 C145,91 149,95 155,93 C160,91 163,83 166,77 C168,74 172,74 173,78 C174,83 172,89 172,93 C176,86 183,76 191,76 C198,76 201,83 202,89 C203,94 209,95 215,90 C219,87 222,82 224,78"
+              fill="none" stroke="#14492C" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand-lockup">
+        <div class="zaan-logo-circle" aria-label="Zaan Logo">
+          <svg viewBox="0 0 245 145">
+            <use href="#zaan-script-mark"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>ZAAN BAKERY &amp; CAFE</h1>
+          <span data-i18n="brandSub">زان بيكري آند كافيه • النجف الأشرف</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="#menu" data-i18n="navMenu">قائمة الطعام</a></li>
+          <li><a href="#story" data-i18n="navStory">قصتنا</a></li>
+          <li><a href="#reserve" data-i18n="navReserve">حجز طاولة</a></li>
+          <li><a href="#contact" data-i18n="navContact">تواصل معنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-outline-gold" id="langToggle" onclick="toggleLanguage()">English</button>
+        <button class="btn-cart" onclick="toggleCart(true)">
+          <span data-i18n="cartBtn">السلة</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-pill" data-i18n="heroBadge">✦ من زاندام الهولندية إلى قلب النجف الأشرف</div>
+        <h2 data-i18n="heroTitle">حيث تلتقي <span>عراقة المخبوزات الهولندية</span> بفخامة القهوة المختصة</h2>
+        <p data-i18n="heroDesc">تجربة ضيافة استثنائية تجمع بين المخبوزات الطازجة، البيتزا والمناقيش المحضرة بحرفية، والقهوة المختصة في أجواء هادئة ومصممة بعناية.</p>
+        <div class="hero-cta-group">
+          <a href="#menu" class="btn-primary-gold" data-i18n="heroCtaMenu">استكشف المنيو</a>
+          <a href="#reserve" class="btn-glass" data-i18n="heroCtaReserve">احجز طاولتك</a>
+        </div>
+        <div class="hero-info-strip">
+          <div class="hero-info-item">
+            <strong data-i18n="hoursLabel">أوقات العمل اليومية</strong>
+            <span data-i18n="hoursValue">8:00 صباحاً — 1:00 مساءً</span>
+          </div>
+          <div class="hero-info-item">
+            <strong data-i18n="locLabel">الموقع</strong>
+            <span data-i18n="locValue">النجف الأشرف — العراق</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-emblem-card">
+        <div class="hero-logo-large">
+          <svg viewBox="0 0 245 145">
+            <use href="#zaan-script-mark"/>
+          </svg>
+        </div>
+        <div class="hero-emblem-caption">FROM ZAANDAM NETHERLANDS TO NAJAF</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Categorized Menu Section -->
+  <section id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle" data-i18n="menuSub">BREAD • PASTRY • COFFEE</span>
+        <h2 class="section-title" data-i18n="menuTitle">قائمة الأصناف الفاخرة</h2>
+        <p class="section-desc" data-i18n="menuDesc">اختر القسم المفضل لديك لاستعراض الأصناف وإضافتها مباشرة إلى سلة طلباتك</p>
+      </div>
+
+      <div class="menu-search-bar">
+        <input type="text" id="searchInput" oninput="handleSearch(this.value)" placeholder="ابحث عن مشروب أو طبق بالاسم العربي أو الإنجليزي...">
+      </div>
+
+      <!-- Grid of Category Cards -->
+      <div class="categories-grid" id="categoriesGrid"></div>
+
+      <!-- Filtered Category Items View -->
+      <div class="category-items-view" id="categoryItemsView">
+        <div class="category-topbar">
+          <button class="btn-back-categories" onclick="showAllCategories()">
+            <span id="backArrow">→</span>
+            <span data-i18n="backToCats">العودة لجميع الأقسام</span>
+          </button>
+          <h3 class="active-cat-title" id="activeCategoryHeading"></h3>
+          <span style="color:var(--zaan-muted); font-weight:700; font-size:0.9rem;" id="activeCategoryCount"></span>
+        </div>
+        <div class="items-grid" id="itemsGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Story & Table Reservation -->
+  <section class="story-section" id="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="luxury-card">
+          <span class="section-subtitle">DUTCH ROOTS</span>
+          <h3 data-i18n="storyTitle">قصة زان بيكري آند كافيه</h3>
+          <p style="color:var(--zaan-muted); margin-bottom:1.2rem;" data-i18n="storyBody">
+            في مدينة زاندام الهولندية، لم تكن الرياح مجرد نسيم عابر، بل كانت القوة التي تدفع الطواحين وتصنع الفرص عبر القرون. ننقل هذا الإرث الحرفي الدقيق إلى النجف الأشرف لنقدم لكم مخبوزات طازجة، قهوة هولندية أصيلة (Verkeerd)، وتجربة استراحة راقية تليق بذائقتكم.
+          </p>
+          <div style="background:var(--zaan-cream); padding:1rem 1.2rem; border-radius:14px; border-right:4px solid var(--zaan-green);">
+            <strong style="color:var(--zaan-green-dark); display:block;" data-i18n="hoursCardTitle">ساعات استقبال الضيوف:</strong>
+            <span style="color:var(--zaan-muted); font-weight:700;" data-i18n="hoursValue">يومياً من الساعة 8:00 صباحاً حتى 1:00 مساءً</span>
+          </div>
+        </div>
+
+        <div class="luxury-card" id="reserve">
+          <span class="section-subtitle">VIP RESERVATION</span>
+          <h3 data-i18n="resTitle">حجز طاولة عبر واتساب</h3>
+          <form onsubmit="submitReservationWhatsApp(event)">
+            <div class="form-group">
+              <label data-i18n="resName">الاسم الكريم</label>
+              <input type="text" id="resGuestName" required placeholder="أدخل اسمك الكامل">
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.8rem;">
+              <div class="form-group">
+                <label data-i18n="resGuests">عدد الأشخاص</label>
+                <select id="resGuestCount">
+                  <option value="2">2 أشخاص</option>
+                  <option value="3">3 أشخاص</option>
+                  <option value="4">4 أشخاص</option>
+                  <option value="6">6 أشخاص</option>
+                  <option value="8+">8+ أشخاص (VIP)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label data-i18n="resTime">وقت الحضور (8 ص - 1 م)</label>
+                <select id="resTimeSlot">
+                  <option value="08:30 AM">8:30 صباحاً</option>
+                  <option value="09:30 AM">9:30 صباحاً</option>
+                  <option value="10:30 AM">10:30 صباحاً</option>
+                  <option value="11:30 AM">11:30 صباحاً</option>
+                  <option value="12:30 PM">12:30 مساءً</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label data-i18n="resDate">التاريخ</label>
+              <input type="date" id="resDateInput" required>
+            </div>
+            <button type="submit" class="btn-whatsapp-send" data-i18n="resSubmit">تأكيد الحجز وإرساله للواتساب</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" onclick="toggleCart(false)"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h3 data-i18n="cartTitle">سلة طلباتك</h3>
+      <button class="btn-close-drawer" onclick="toggleCart(false)">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartItemsList"></div>
+    <div class="drawer-footer">
+      <div class="form-group">
+        <label data-i18n="tableNumLabel">رقم الطاولة أو نوع الطلب (سفري / توصيل)</label>
+        <input type="text" id="orderTableInput" placeholder="مثال: طاولة رقم 4 أو سفري">
+      </div>
+      <div class="form-group">
+        <label data-i18n="notesLabel">ملاحظات إضافية</label>
+        <input type="text" id="orderNotesInput" placeholder="مثال: بدون سكر، إضافة ثلج...">
+      </div>
+      <div class="total-row">
+        <span data-i18n="totalLabel">المجموع الكلي:</span>
+        <span id="cartTotalAmount">0 د.ع</span>
+      </div>
+      <button class="btn-whatsapp-send" onclick="sendOrderToWhatsApp()" data-i18n="sendWaBtn">
+        إرسال الطلب مباشرة إلى واتساب الكافيه
+      </button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-lockup" style="margin-bottom:1rem;">
+          <div class="zaan-logo-circle">
+            <svg viewBox="0 0 245 145">
+              <use href="#zaan-script-mark"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1>ZAAN BAKERY &amp; CAFE</h1>
+            <span>ZAANDAM • NAJAF</span>
+          </div>
+        </div>
+        <p style="font-size:0.9rem; color:rgba(255,255,255,0.75);">
+          BREAD • PASTRY • COFFEE — BAKE • BREAK • SHARE • TAKE A BREAK
+        </p>
+      </div>
+
+      <div>
+        <h4 style="color:var(--zaan-gold); margin-bottom:0.8rem;" data-i18n="hoursLabel">أوقات العمل</h4>
+        <p data-i18n="hoursValue">يومياً: 8:00 صباحاً — 1:00 مساءً</p>
+        <p style="margin-top:0.5rem;" data-i18n="locValue">النجف الأشرف — العراق</p>
+      </div>
+
+      <div>
+        <h4 style="color:var(--zaan-gold); margin-bottom:0.8rem;" data-i18n="waSettingsTitle">حجز الطلبات والطاولات</h4>
+        <p style="font-size:0.85rem; color:rgba(255,255,255,0.75);" data-i18n="waDirectNote">الطلبات وحجوزات الطاولات تُرسل مباشرة عبر واتساب إلى الكافيه.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ZAAN BAKERY &amp; CAFE. All Rights Reserved.</span>
+      <span>Dutch Roots • Crafted in Najaf</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // ==========================================
+    // رقم واتساب الكافيه المعتمد بصيغة دولية
+    // ==========================================
+    const DEFAULT_WHATSAPP_NUMBER = "9647822783308";
+    let CAFE_WHATSAPP_NUMBER = localStorage.getItem('zaan_wa_number') || DEFAULT_WHATSAPP_NUMBER;
+
+    const menuData = [
+      {
+        id: "hot-drinks",
+        ar: "المشروبات الساخنة",
+        en: "HOT DRINKS",
+        icon: `<path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/>`,
+        items: [
+          { ar: "فيركيرد (القهوة الهولندية)", en: "VERKEERD (DUTCH COFFEE)", price: 5500 },
+          { ar: "إسبريسو سنغل", en: "SINGLE ESPRESSO", price: 3000 },
+          { ar: "إسبريسو دبل", en: "DOUBLE ESPRESSO", price: 4000 },
+          { ar: "فلات وايت", en: "FLAT WHITE", price: 4500 },
+          { ar: "كورتادو", en: "CORTADO", price: 4500 },
+          { ar: "ماكياتو", en: "MACCHIATO", price: 4500 },
+          { ar: "لاتيه", en: "LATTE", price: 4500 },
+          { ar: "سبانيش لاتيه", en: "SPANISH LATTE", price: 4500 },
+          { ar: "أمريكانو", en: "AMERICANO", price: 4500 },
+          { ar: "كابتشينو", en: "CAPPUCCINO", price: 4500 },
+          { ar: "قهوة تركية سادة", en: "TURKISH COFFEE", price: 3000 },
+          { ar: "قهوة تركية بالهيل", en: "TURKISH COFFEE WITH CARDAMOM", price: 3500 },
+          { ar: "لونغ بلاك", en: "LONG BLACK", price: 4500 },
+          { ar: "قهوة بالبندق", en: "HAZELNUT COFFEE", price: 4500 },
+          { ar: "نسكافيه", en: "NESCAFÉ", price: 3500 },
+          { ar: "شوكولاتة ساخنة", en: "HOT CHOCOLATE", price: 3500 },
+          { ar: "حليب ساخن", en: "HOT MILK", price: 2500 }
+        ]
+      },
+      {
+        id: "iced-drinks",
+        ar: "القهوة الباردة",
+        en: "ICED DRINKS",
+        icon: `<path d="M6 3h12l-1.5 18h-9L6 3z"/><line x1="5" y1="7" x2="19" y2="7"/><line x1="14" y1="1" x2="11" y2="12"/><rect x="9" y="11" width="3" height="3"/><rect x="13" y="14" width="3" height="3"/>`,
+        items: [
+          { ar: "آيس إسبريسو", en: "ICED ESPRESSO", price: 4500 },
+          { ar: "آيس أمريكانو", en: "ICED AMERICANO", price: 4500 },
+          { ar: "آيس موكا", en: "ICED MOCHA", price: 4500 },
+          { ar: "آيس أوريو", en: "ICED OREO", price: 4500 },
+          { ar: "آيس بستاشيو", en: "ICED PISTACHIO", price: 4500 },
+          { ar: "آيس كوكو نات", en: "ICED COCONUT", price: 4500 },
+          { ar: "آيس شوكولاتة", en: "ICED CHOCOLATE", price: 4500 },
+          { ar: "آيس سبانيش لاتيه", en: "ICED SPANISH LATTE", price: 4500 },
+          { ar: "إسبريسو تونيك", en: "ESPRESSO TONIC", price: 4500 }
+        ]
+      },
+      {
+        id: "specialty-coffee",
+        ar: "القهوة المختصة",
+        en: "SPECIALTY COFFEE",
+        icon: `<path d="M5 3h14l-5 8v2l4 8H6l4-8v-2L5 3z"/><line x1="8" y1="13" x2="16" y2="13"/>`,
+        items: [
+          { ar: "V60 - قهوة مقطرة", en: "V60 - POUR OVER", price: 6000 },
+          { ar: "B75 - قهوة مقطرة", en: "B75 - POUR OVER", price: 6000 },
+          { ar: "كولد برو", en: "COLD BREW", price: 6000 }
+        ]
+      },
+      {
+        id: "matcha",
+        ar: "الماتشا",
+        en: "MATCHA",
+        icon: `<path d="M3 12h12a6 6 0 0 1-12 0z"/><line x1="2" y1="18" x2="22" y2="18"/><path d="M18 7v9"/><path d="M16 7c0-2 4-2 4 0"/>`,
+        items: [
+          { ar: "آيس ماتشا لاتيه", en: "ICED MATCHA LATTE", price: 4500 },
+          { ar: "ماتشا بالفستق الحلبي", en: "PISTACHIO MATCHA", price: 6000 },
+          { ar: "ماتشا بجوز الهند", en: "COCONUT MATCHA", price: 6000 },
+          { ar: "ماتشا كلاسيك بارد", en: "CLASSIC ICED MATCHA", price: 5000 },
+          { ar: "ماتشا بالتوت الأزرق", en: "BLUEBERRY MATCHA", price: 5000 },
+          { ar: "ماتشا بالفراولة", en: "STRAWBERRY MATCHA", price: 5000 },
+          { ar: "ماتشا بالمانجو", en: "MANGO MATCHA", price: 6000 }
+        ]
+      },
+      {
+        id: "tea",
+        ar: "الشاي",
+        en: "TEA",
+        icon: `<path d="M7 4h10c-1 4-2 6-2 10s1 5 2 7H7c1-2 2-3 2-7S8 8 7 4z"/><line x1="5" y1="21" x2="19" y2="21"/>`,
+        items: [
+          { ar: "شاي", en: "TEA", price: 1000 },
+          { ar: "شاي نعناع", en: "MINT TEA", price: 2000 },
+          { ar: "شاي ليمون", en: "LEMON TEA", price: 2000 }
+        ]
+      },
+      {
+        id: "mojito",
+        ar: "الموهيتو",
+        en: "MOJITO",
+        icon: `<path d="M7 5h10l-1 16H8L7 5z"/><circle cx="15" cy="5" r="3"/><line x1="11" y1="2" x2="12" y2="14"/>`,
+        items: [
+          { ar: "بلو موهيتو", en: "BLUE MOJITO", price: 4000 },
+          { ar: "موهيتو نعناع", en: "MINT MOJITO", price: 4000 },
+          { ar: "موهيتو جوز الهند", en: "COCONUT MOJITO", price: 4000 },
+          { ar: "موهيتو مانجو", en: "MANGO MOJITO", price: 4500 },
+          { ar: "موهيتو زنجبيل", en: "GINGER MOJITO", price: 4000 },
+          { ar: "موهيتو باشن فروت", en: "PASSION FRUIT MOJITO", price: 5000 },
+          { ar: "فلامنكو", en: "FLAMINGO", price: 4000 },
+          { ar: "تولين", en: "TULIN", price: 4500 }
+        ]
+      },
+      {
+        id: "smoothie",
+        ar: "السموذي",
+        en: "SMOOTHIE",
+        icon: `<path d="M6 8h12l-1.5 13h-9L6 8z"/><path d="M6 8a6 6 0 0 1 12 0"/><line x1="12" y1="2" x2="12" y2="8"/>`,
+        items: [
+          { ar: "سموذي الأناناس", en: "PINEAPPLE SMOOTHIE", price: 5000 },
+          { ar: "سموذي الفراولة", en: "STRAWBERRY SMOOTHIE", price: 5000 },
+          { ar: "سموذي التوت الأزرق", en: "BLUEBERRY SMOOTHIE", price: 5000 },
+          { ar: "سموذي المانجو والموز", en: "MANGO & BANANA SMOOTHIE", price: 5500 }
+        ]
+      },
+      {
+        id: "fresh-juices",
+        ar: "العصائر الطازجة",
+        en: "FRESH JUICES",
+        icon: `<circle cx="12" cy="13" r="7"/><line x1="12" y1="6" x2="12" y2="20"/><line x1="5" y1="13" x2="19" y2="13"/><line x1="7" y1="8" x2="17" y2="18"/>`,
+        items: [
+          { ar: "عصير ليمون", en: "FRESH LEMON JUICE", price: 4000 },
+          { ar: "ليمون بالنعناع", en: "LEMON MINT JUICE", price: 4500 },
+          { ar: "برتقال وليمون", en: "ORANGE & LEMON JUICE", price: 4000 },
+          { ar: "عصير فراولة", en: "STRAWBERRY JUICE", price: 4000 },
+          { ar: "عصير أناناس", en: "PINEAPPLE JUICE", price: 4000 },
+          { ar: "كوكتيل فواكه", en: "MIXED FRUIT JUICE", price: 5000 },
+          { ar: "عصير مانجو", en: "MANGO JUICE", price: 4500 },
+          { ar: "فراولة وموز", en: "STRAWBERRY & BANANA", price: 4000 }
+        ]
+      },
+      {
+        id: "milkshake",
+        ar: "الميلك شيك",
+        en: "MILKSHAKE",
+        icon: `<path d="M7 9h10l-1.2 12H8.2L7 9z"/><path d="M7 9c0-3 2-5 5-5s5 2 5 5"/><line x1="15" y1="2" x2="13" y2="9"/>`,
+        items: [
+          { ar: "ميلك شيك نوتيلا", en: "NUTELLA MILKSHAKE", price: 5000 },
+          { ar: "ميلك شيك لوتس", en: "LOTUS MILKSHAKE", price: 5000 },
+          { ar: "ميلك شيك بستاشيو", en: "PISTACHIO MILKSHAKE", price: 5000 },
+          { ar: "ميلك شيك أوريو", en: "OREO MILKSHAKE", price: 5000 },
+          { ar: "ميلك شيك كندر", en: "KINDER MILKSHAKE", price: 5000 },
+          { ar: "ميلك شيك ميكس", en: "MIXED MILKSHAKE", price: 6000 }
+        ]
+      },
+      {
+        id: "pizza",
+        ar: "البيتزا",
+        en: "PIZZA",
+        icon: `<path d="M12 3L3 20c5.5 2 12.5 2 18 0L12 3z"/><circle cx="11" cy="12" r="1.5"/><circle cx="14" cy="15" r="1.5"/><circle cx="9" cy="16" r="1.3"/>`,
+        items: [
+          { ar: "بيتزا زان", en: "ZAAN PIZZA", price: 12000 },
+          { ar: "بيتزا ستيك لحم", en: "BEEF STEAK PIZZA", price: 14000 },
+          { ar: "بيتزا ستيك دجاج", en: "CHICKEN STEAK PIZZA", price: 12000 },
+          { ar: "بيتزا أمستردام", en: "AMSTERDAM PIZZA", price: 12000 },
+          { ar: "بيتزا ببروني", en: "PEPPERONI PIZZA", price: 11000 },
+          { ar: "بيتزا ألفريدو", en: "ALFREDO PIZZA", price: 12000 },
+          { ar: "بيتزا مارغريتا", en: "MARGHERITA PIZZA", price: 11000 },
+          { ar: "بيتزا هالبينو", en: "JALAPEÑO PIZZA", price: 12000 },
+          { ar: "بيتزا خضار", en: "VEGETARIAN PIZZA", price: 9000 }
+        ]
+      },
+      {
+        id: "manakish",
+        ar: "المناقيش",
+        en: "MANAKISH",
+        icon: `<ellipse cx="12" cy="12" rx="9" ry="7"/><circle cx="10" cy="11" r="0.8"/><circle cx="14" cy="13" r="0.8"/><circle cx="12" cy="10" r="0.8"/><circle cx="9" cy="13" r="0.8"/>`,
+        items: [
+          { ar: "زاندام", en: "ZAANDAM", price: 5000 },
+          { ar: "ميكسيكانو", en: "MEXICANO", price: 4500 },
+          { ar: "ميكسيكانو بالجبن", en: "MEXICANO CHEESE", price: 5000 },
+          { ar: "مناقيش زعتر", en: "ZAATAR", price: 2500 },
+          { ar: "زعتر بالجبن", en: "ZAATAR & CHEESE", price: 3000 },
+          { ar: "محمرة", en: "MUHAMMARA", price: 3000 },
+          { ar: "محمرة بالجبن", en: "MUHAMMARA & CHEESE", price: 3500 },
+          { ar: "جبنة وزيتون", en: "CHEESE & OLIVE", price: 3500 },
+          { ar: "ببروني", en: "PEPPERONI", price: 4000 },
+          { ar: "نوتيلا", en: "NUTELLA", price: 3500 },
+          { ar: "أربعة أجبان", en: "FOUR CHEESE", price: 4000 },
+          { ar: "صينية زان", en: "ZAAN SHARING PLATTER", price: 15000 }
+        ]
+      },
+      {
+        id: "sandwich",
+        ar: "الساندويتش",
+        en: "SANDWICH",
+        icon: `<path d="M4 11c0-3 4-5 8-5s8 2 8 5"/><path d="M3 14c3 1 6-1 9 0s6 1 9 0"/><path d="M4 17c0 2 4 3 8 3s8-1 8-3"/>`,
+        items: [
+          { ar: "فاهيتا الدجاج", en: "CHICKEN FAJITA", price: 5000 },
+          { ar: "فاهيتا اللحم", en: "BEEF FAJITA", price: 7000 },
+          { ar: "مرتديلا وخضار", en: "MORTADELLA & VEGETABLE", price: 4000 },
+          { ar: "ماتيلدا", en: "MATILDA", price: 5000 },
+          { ar: "لحم بعجين", en: "LAHM BI AJEEN", price: 5000 },
+          { ar: "لحم بعجين بالجبن", en: "CHEESE LAHM BI AJEEN", price: 6500 }
+        ]
+      },
+      {
+        id: "calzone",
+        ar: "الكالزون",
+        en: "CALZONE",
+        icon: `<path d="M4 15a8 8 0 0 1 16 0z"/><line x1="4" y1="15" x2="20" y2="15"/>`,
+        items: [
+          { ar: "كالزون دجاج", en: "CHICKEN CALZONE", price: 8000 }
+        ]
+      },
+      {
+        id: "waffles",
+        ar: "الوافل",
+        en: "WAFFLES",
+        icon: `<rect x="4" y="5" width="16" height="14" rx="3"/><line x1="9" y1="5" x2="9" y2="19"/><line x1="15" y1="5" x2="15" y2="19"/><line x1="4" y1="10" x2="20" y2="10"/><line x1="4" y1="14" x2="20" y2="14"/>`,
+        items: [
+          { ar: "وافل كلاسيك", en: "CLASSIC WAFFLE", price: 5000 },
+          { ar: "وافل أوريو", en: "OREO WAFFLE", price: 5000 },
+          { ar: "وافل بستاشيو", en: "PISTACHIO WAFFLE", price: 5000 },
+          { ar: "وافل كندر", en: "KINDER WAFFLE", price: 5000 },
+          { ar: "وافل ميكس", en: "MIXED WAFFLE", price: 5500 }
+        ]
+      },
+      {
+        id: "crepe",
+        ar: "الكريب",
+        en: "CREPE",
+        icon: `<path d="M4 7l8 12 8-12"/><path d="M4 7c4 2 12 2 16 0"/>`,
+        items: [
+          { ar: "كريب نوتيلا", en: "NUTELLA CREPE", price: 5000 },
+          { ar: "كريب فراولة", en: "STRAWBERRY CREPE", price: 5000 },
+          { ar: "كريب رول", en: "CREPE ROLL", price: 5000 },
+          { ar: "كريب بستاشيو", en: "PISTACHIO CREPE", price: 5000 },
+          { ar: "كريب لوتس", en: "LOTUS CREPE", price: 5000 },
+          { ar: "فيتوتشيني كريب", en: "CREPE FETTUCCINE", price: 5000 }
+        ]
+      }
+    ];
+
+    const translations = {
+      ar: {
+        brandSub: "زان بيكري آند كافيه • النجف الأشرف",
+        navMenu: "قائمة الطعام",
+        navStory: "قصتنا",
+        navReserve: "حجز طاولة",
+        navContact: "تواصل معنا",
+        cartBtn: "السلة",
+        heroBadge: "✦ من زاندام الهولندية إلى قلب النجف الأشرف",
+        heroTitle: "حيث تلتقي <span>عراقة المخبوزات الهولندية</span> بفخامة القهوة المختصة",
+        heroDesc: "تجربة ضيافة استثنائية تجمع بين المخبوزات الطازجة، البيتزا والمناقيش المحضرة بحرفية، والقهوة المختصة في أجواء هادئة ومصممة بعناية.",
+        heroCtaMenu: "استكشف المنيو",
+        heroCtaReserve: "احجز طاولتك",
+        hoursLabel: "أوقات العمل اليومية",
+        hoursValue: "8:00 صباحاً — 1:00 مساءً",
+        locLabel: "الموقع",
+        locValue: "النجف الأشرف — العراق",
+        menuSub: "BREAD • PASTRY • COFFEE",
+        menuTitle: "قائمة الأصناف الفاخرة",
+        menuDesc: "اختر القسم المفضل لديك لاستعراض الأصناف وإضافتها مباشرة إلى سلة طلباتك",
+        backToCats: "العودة لجميع الأقسام",
+        storyTitle: "قصة زان بيكري آند كافيه",
+        storyBody: "في مدينة زاندام الهولندية، لم تكن الرياح مجرد نسيم عابر، بل كانت القوة التي تدفع الطواحين وتصنع الفرص عبر القرون. ننقل هذا الإرث الحرفي الدقيق إلى النجف الأشرف لنقدم لكم مخبوزات طازجة، قهوة هولندية أصيلة (Verkeerd)، وتجربة استراحة راقية تليق بذائقتكم.",
+        hoursCardTitle: "ساعات استقبال الضيوف:",
+        resTitle: "حجز طاولة عبر واتساب",
+        resName: "الاسم الكريم",
+        resGuests: "عدد الأشخاص",
+        resTime: "وقت الحضور (8 ص - 1 م)",
+        resDate: "التاريخ",
+        resSubmit: "تأكيد الحجز وإرساله للواتساب",
+        cartTitle: "سلة طلباتك",
+        tableNumLabel: "رقم الطاولة أو نوع الطلب (سفري / توصيل)",
+        notesLabel: "ملاحظات إضافية",
+        totalLabel: "المجموع الكلي:",
+        sendWaBtn: "إرسال الطلب مباشرة إلى واتساب الكافيه",
+        waSettingsTitle: "حجز الطلبات والطاولات",
+        waDirectNote: "الطلبات وحجوزات الطاولات تُرسل مباشرة عبر واتساب إلى الكافيه.",
+        addBtn: "+ أضف للسلة",
+        currency: "د.ع",
+        itemsCount: "صنف"
+      },
+      en: {
+        brandSub: "ZAAN BAKERY & CAFE • NAJAF",
+        navMenu: "Menu",
+        navStory: "Our Story",
+        navReserve: "Book a Table",
+        navContact: "Contact",
+        cartBtn: "Cart",
+        heroBadge: "✦ From Zaandam Netherlands to Najaf",
+        heroTitle: "Where <span>Dutch Bakery Heritage</span> Meets Specialty Coffee",
+        heroDesc: "An elevated hospitality experience blending artisan baked goods, stone-baked pizza & manakish, and specialty coffee in a serene atmosphere.",
+        heroCtaMenu: "Explore Menu",
+        heroCtaReserve: "Reserve a Table",
+        hoursLabel: "Daily Opening Hours",
+        hoursValue: "8:00 AM — 1:00 PM",
+        locLabel: "Location",
+        locValue: "Al-Najaf — Iraq",
+        menuSub: "BREAD • PASTRY • COFFEE",
+        menuTitle: "Curated Menu Categories",
+        menuDesc: "Select a category below to browse dishes and add them directly to your order",
+        backToCats: "Back to All Categories",
+        storyTitle: "The Story of Zaan Bakery & Cafe",
+        storyBody: "In Zaandam, the wind has always been more than a breeze—it has driven mills, people, and opportunities for centuries. We bring this Dutch artisanal craft to Najaf with fresh pastries, authentic Dutch Verkeerd coffee, and a refined sanctuary to take a break.",
+        hoursCardTitle: "Guest Reception Hours:",
+        resTitle: "Reserve a Table via WhatsApp",
+        resName: "Full Name",
+        resGuests: "Number of Guests",
+        resTime: "Arrival Time (8 AM - 1 PM)",
+        resDate: "Date",
+        resSubmit: "Confirm & Send via WhatsApp",
+        cartTitle: "Your Order Cart",
+        tableNumLabel: "Table Number or Order Type (Takeaway / Delivery)",
+        notesLabel: "Special Notes",
+        totalLabel: "Total Amount:",
+        sendWaBtn: "Send Order Directly to Cafe WhatsApp",
+        waSettingsTitle: "Orders & Table Booking",
+        waDirectNote: "Orders and table bookings are sent directly via WhatsApp to the cafe.",
+        addBtn: "+ Add",
+        currency: "IQD",
+        itemsCount: "Items"
+      }
+    };
+
+    let currentLang = 'ar';
+    let activeCategoryId = null;
+    let cart = [];
+
+    function formatPrice(num) {
+      return num.toLocaleString('en-US');
+    }
+
+    function renderCategories() {
+      const grid = document.getElementById('categoriesGrid');
+      grid.innerHTML = menuData.map(cat => `
+        <div class="category-tile" onclick="openCategory('${cat.id}')">
+          <div class="category-circle-badge">
+            <svg viewBox="0 0 24 24">${cat.icon}</svg>
+          </div>
+          <div class="category-gold-plate">
+            <h3>${currentLang === 'ar' ? cat.ar : cat.en}</h3>
+            <span>${cat.items.length} ${translations[currentLang].itemsCount}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openCategory(catId) {
+      activeCategoryId = catId;
+      const cat = menuData.find(c => c.id === catId);
+      if (!cat) return;
+
+      document.getElementById('categoriesGrid').style.display = 'none';
+      const view = document.getElementById('categoryItemsView');
+      view.classList.add('active');
+
+      document.getElementById('activeCategoryHeading').textContent =
+        currentLang === 'ar' ? `${cat.ar} (${cat.en})` : `${cat.en} (${cat.ar})`;
+      document.getElementById('activeCategoryCount').textContent =
+        `${cat.items.length} ${translations[currentLang].itemsCount}`;
+
+      renderItemsList(cat.items);
+      document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function showAllCategories() {
+      activeCategoryId = null;
+      document.getElementById('searchInput').value = '';
+      document.getElementById('categoryItemsView').classList.remove('active');
+      document.getElementById('categoriesGrid').style.display = 'grid';
+    }
+
+    function renderItemsList(items) {
+      const itemsGrid = document.getElementById('itemsGrid');
+      const curr = translations[currentLang].currency;
+      const addLabel = translations[currentLang].addBtn;
+
+      itemsGrid.innerHTML = items.map(item => `
+        <div class="menu-item-card">
+          <div class="item-names">
+            <h4>${currentLang === 'ar' ? item.ar : item.en}</h4>
+            <p>${currentLang === 'ar' ? item.en : item.ar}</p>
+          </div>
+          <div class="item-footer">
+            <span class="item-price">${formatPrice(item.price)} <small>${curr}</small></span>
+            <button class="btn-add-item" onclick='addToCart(${JSON.stringify(item).replace(/'/g, "&#39;")})'>
+              ${addLabel}
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function handleSearch(query) {
+      const q = query.trim().toLowerCase();
+      if (!q) {
+        if (activeCategoryId) {
+          openCategory(activeCategoryId);
+        } else {
+          showAllCategories();
+        }
+        return;
+      }
+
+      const matched = [];
+      menuData.forEach(cat => {
+        cat.items.forEach(item => {
+          if (item.ar.toLowerCase().includes(q) || item.en.toLowerCase().includes(q)) {
+            matched.push(item);
+          }
+        });
+      });
+
+      document.getElementById('categoriesGrid').style.display = 'none';
+      const view = document.getElementById('categoryItemsView');
+      view.classList.add('active');
+      document.getElementById('activeCategoryHeading').textContent =
+        currentLang === 'ar' ? `نتائج البحث: "${query}"` : `Search Results: "${query}"`;
+      document.getElementById('activeCategoryCount').textContent =
+        `${matched.length} ${translations[currentLang].itemsCount}`;
+      renderItemsList(matched);
+    }
+
+    function addToCart(item) {
+      const existing = cart.find(c => c.en === item.en);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...item, qty: 1 });
+      }
+      updateCartUI();
+      showToast(currentLang === 'ar' ? `تمت إضافة "${item.ar}" إلى السلة` : `Added "${item.en}" to cart`);
+    }
+
+    function changeQty(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const countEl = document.getElementById('cartCount');
+      const listEl = document.getElementById('cartItemsList');
+      const totalEl = document.getElementById('cartTotalAmount');
+      const curr = translations[currentLang].currency;
+
+      const totalQty = cart.reduce((sum, i) => sum + i.qty, 0);
+      const totalAmount = cart.reduce((sum, i) => sum + (i.price * i.qty), 0);
+
+      countEl.textContent = totalQty;
+      totalEl.textContent = `${formatPrice(totalAmount)} ${curr}`;
+
+      if (cart.length === 0) {
+        listEl.innerHTML = `<p style="text-align:center; color:var(--zaan-muted); padding:2.5rem 0;">
+          ${currentLang === 'ar' ? 'السلة فارغة حالياً. اختر أصنافك المفضلة من المنيو.' : 'Your cart is currently empty.'}
+        </p>`;
+        return;
+      }
+
+      listEl.innerHTML = cart.map((item, idx) => `
+        <div class="cart-item-row">
+          <div>
+            <strong style="display:block; color:var(--zaan-green-dark);">
+              ${currentLang === 'ar' ? item.ar : item.en}
+            </strong>
+            <small style="color:var(--zaan-muted);">
+              ${formatPrice(item.price)} × ${item.qty} = ${formatPrice(item.price * item.qty)} ${curr}
+            </small>
+          </div>
+          <div class="qty-controls">
+            <button class="qty-btn" onclick="changeQty(${idx}, -1)">-</button>
+            <span style="font-weight:800; min-width:20px; text-align:center;">${item.qty}</span>
+            <button class="qty-btn" onclick="changeQty(${idx}, 1)">+</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleCart(open) {
+      const drawer = document.getElementById('cartDrawer');
+      const backdrop = document.getElementById('drawerBackdrop');
+      if (open) {
+        drawer.classList.add('open');
+        backdrop.classList.add('open');
+      } else {
+        drawer.classList.remove('open');
+        backdrop.classList.remove('open');
+      }
+    }
+
+    function sendOrderToWhatsApp() {
+      if (cart.length === 0) {
+        showToast(currentLang === 'ar' ? 'يرجى إضافة أصناف للسلة أولاً' : 'Please add items first');
+        return;
+      }
+
+      const tableInfo = document.getElementById('orderTableInput').value.trim() || 'غير محدد';
+      const notes = document.getElementById('orderNotesInput').value.trim() || 'لا توجد';
+      const totalAmount = cart.reduce((sum, i) => sum + (i.price * i.qty), 0);
+
+      let msg = `*طلب جديد — ZAAN BAKERY & CAFE*%0A`;
+      msg += `--------------------------%0A`;
+      cart.forEach((item, i) => {
+        msg += `${i + 1}. *${item.ar}* (${item.en})%0A`;
+        msg += `   الكمية: ${item.qty} × ${formatPrice(item.price)} = *${formatPrice(item.price * item.qty)} د.ع*%0A`;
+      });
+      msg += `--------------------------%0A`;
+      msg += `*رقم الطاولة / النوع:* ${encodeURIComponent(tableInfo)}%0A`;
+      msg += `*الملاحظات:* ${encodeURIComponent(notes)}%0A`;
+      msg += `*المجموع الكلي:* *${formatPrice(totalAmount)} د.ع*`;
+
+      window.open(`https://wa.me/${DEFAULT_WHATSAPP_NUMBER}?text=${msg}`, '_blank');
+    }
+
+    function submitReservationWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('resGuestName').value.trim();
+      const guests = document.getElementById('resGuestCount').value;
+      const time = document.getElementById('resTimeSlot').value;
+      const date = document.getElementById('resDateInput').value;
+
+      const textLines = [
+        "حجز طاولة — ZAAN BAKERY & CAFE",
+        "------------------------",
+        `الاسم: ${name}`,
+        `عدد الأشخاص: ${guests}`,
+        `التاريخ: ${date}`,
+        `الوقت: ${time}`
+      ].join("\n");
+
+      window.open(`https://wa.me/${DEFAULT_WHATSAPP_NUMBER}?text=${encodeURIComponent(textLines)}`, '_blank');
+    }
+
+
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      document.body.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+      document.documentElement.lang = currentLang;
+      document.getElementById('langToggle').textContent = currentLang === 'ar' ? 'English' : 'عربي';
+      document.getElementById('backArrow').textContent = currentLang === 'ar' ? '→' : '←';
+      document.getElementById('searchInput').placeholder = currentLang === 'ar'
+        ? 'ابحث عن مشروب أو طبق بالاسم العربي أو الإنجليزي...'
+        : 'Search drinks or dishes in English or Arabic...';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[currentLang][key]) {
+          el.innerHTML = translations[currentLang][key];
+        }
+      });
+
+      renderCategories();
+      if (activeCategoryId) {
+        openCategory(activeCategoryId);
+      }
+      updateCartUI();
+    }
+
+    function showToast(text) {
+      const t = document.getElementById('toast');
+      t.textContent = text;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2400);
+    }
+
+    // Initialize
+    document.getElementById('resDateInput').valueAsDate = new Date();
+    renderCategories();
+    updateCartUI();
+  </script>
+</body>
+</html>
